@@ -1,0 +1,40 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run face ID",
+			"type": "shell",
+			"command": "C:\\Users\\ndild\\OneDrive\\Desktop\\faceid\\.venv\\Scripts\\python.exe",
+			"args": [
+				"main.py"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Run Jaina search",
+			"type": "shell",
+			"command": "C:\\Users\\ndild\\OneDrive\\Desktop\\faceid\\.venv\\Scripts\\python.exe",
+			"args": [
+				"main.py",
+				"--reference",
+				"faces/jaina.jpeg",
+				"--output-dir",
+				"results_jaina"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Run all people search",
+			"type": "shell",
+			"command": "C:\\Users\\ndild\\OneDrive\\Desktop\\faceid\\.venv\\Scripts\\python.exe",
+			"args": [
+				"multi.py"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}
